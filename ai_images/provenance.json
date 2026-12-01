@@ -1,0 +1,682 @@
+[
+  {
+    "file": "g1_01.png",
+    "group": "g1",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese residential street, a parked city bus at the curb, a small child stepping out from behind the bus into the road, motorbikes parked, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1801,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g1_02.png",
+    "group": "g1",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese residential street, a parked city bus at the curb, a small child stepping out from behind the bus into the road, motorbikes parked, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1802,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g1_03.png",
+    "group": "g1",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese residential street, a parked city bus at the curb, a small child stepping out from behind the bus into the road, motorbikes parked, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1803,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g1_04.png",
+    "group": "g1",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese residential street, a parked city bus at the curb, a small child stepping out from behind the bus into the road, motorbikes parked, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1804,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g1_05.png",
+    "group": "g1",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese residential street, a parked city bus at the curb, a small child stepping out from behind the bus into the road, motorbikes parked, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1805,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g1_06.png",
+    "group": "g1",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese residential street, a parked city bus at the curb, a small child stepping out from behind the bus into the road, motorbikes parked, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1806,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g1_07.png",
+    "group": "g1",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese residential street, a parked city bus at the curb, a small child stepping out from behind the bus into the road, motorbikes parked, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1807,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g1_08.png",
+    "group": "g1",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese residential street, a parked city bus at the curb, a small child stepping out from behind the bus into the road, motorbikes parked, daytime",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1808,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g2_01.png",
+    "group": "g2",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections of street lights, cars ahead with tail lights",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1901,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g2_02.png",
+    "group": "g2",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections of street lights, cars ahead with tail lights",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1902,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g2_03.png",
+    "group": "g2",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections of street lights, cars ahead with tail lights",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1903,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g2_04.png",
+    "group": "g2",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections of street lights, cars ahead with tail lights",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1904,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g2_05.png",
+    "group": "g2",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections of street lights, cars ahead with tail lights",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1905,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g2_06.png",
+    "group": "g2",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections of street lights, cars ahead with tail lights",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1906,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g2_07.png",
+    "group": "g2",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections of street lights, cars ahead with tail lights",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1907,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g2_08.png",
+    "group": "g2",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Hanoi street at night, heavy rain, a pedestrian with umbrella crossing the road in front of the car, wet road reflections of street lights, cars ahead with tail lights",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 1908,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g3_01.png",
+    "group": "g3",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, narrow Vietnamese alley in daytime, parked cars along the side, people walking, small shops, electric wires overhead",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2001,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g3_02.png",
+    "group": "g3",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, narrow Vietnamese alley in daytime, parked cars along the side, people walking, small shops, electric wires overhead",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2002,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g3_03.png",
+    "group": "g3",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, narrow Vietnamese alley in daytime, parked cars along the side, people walking, small shops, electric wires overhead",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2003,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g3_04.png",
+    "group": "g3",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, narrow Vietnamese alley in daytime, parked cars along the side, people walking, small shops, electric wires overhead",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2004,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g3_05.png",
+    "group": "g3",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, narrow Vietnamese alley in daytime, parked cars along the side, people walking, small shops, electric wires overhead",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2005,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g3_06.png",
+    "group": "g3",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, narrow Vietnamese alley in daytime, parked cars along the side, people walking, small shops, electric wires overhead",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2006,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g3_07.png",
+    "group": "g3",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, narrow Vietnamese alley in daytime, parked cars along the side, people walking, small shops, electric wires overhead",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2007,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g3_08.png",
+    "group": "g3",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, narrow Vietnamese alley in daytime, parked cars along the side, people walking, small shops, electric wires overhead",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2008,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g4_01.png",
+    "group": "g4",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese road in dense fog, a bus and cars ahead with headlights on, a person standing on the roadside, low visibility",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2101,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g4_02.png",
+    "group": "g4",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese road in dense fog, a bus and cars ahead with headlights on, a person standing on the roadside, low visibility",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2102,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g4_03.png",
+    "group": "g4",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese road in dense fog, a bus and cars ahead with headlights on, a person standing on the roadside, low visibility",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2103,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g4_04.png",
+    "group": "g4",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese road in dense fog, a bus and cars ahead with headlights on, a person standing on the roadside, low visibility",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2104,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g4_05.png",
+    "group": "g4",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese road in dense fog, a bus and cars ahead with headlights on, a person standing on the roadside, low visibility",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2105,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g4_06.png",
+    "group": "g4",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese road in dense fog, a bus and cars ahead with headlights on, a person standing on the roadside, low visibility",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2106,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g4_07.png",
+    "group": "g4",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese road in dense fog, a bus and cars ahead with headlights on, a person standing on the roadside, low visibility",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2107,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g4_08.png",
+    "group": "g4",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, Vietnamese road in dense fog, a bus and cars ahead with headlights on, a person standing on the roadside, low visibility",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2108,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g5_01.png",
+    "group": "g5",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, Ho Chi Minh City, evening traffic",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2201,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g5_02.png",
+    "group": "g5",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, Ho Chi Minh City, evening traffic",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2202,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g5_03.png",
+    "group": "g5",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, Ho Chi Minh City, evening traffic",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2203,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": false
+  },
+  {
+    "file": "g5_04.png",
+    "group": "g5",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, Ho Chi Minh City, evening traffic",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2204,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g5_05.png",
+    "group": "g5",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, Ho Chi Minh City, evening traffic",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2205,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g5_06.png",
+    "group": "g5",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, Ho Chi Minh City, evening traffic",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2206,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g5_07.png",
+    "group": "g5",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, Ho Chi Minh City, evening traffic",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2207,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  },
+  {
+    "file": "g5_08.png",
+    "group": "g5",
+    "model": "SG161222/Realistic_Vision_V5.1_noVAE",
+    "vae": "stabilityai/sd-vae-ft-mse",
+    "prompt": "dashcam photo, view from car windshield, eye level, realistic, photograph, 35mm, natural colors, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, Ho Chi Minh City, evening traffic",
+    "negative": "cartoon, illustration, painting, 3d render, anime, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, duplicate, blurry, watermark, text, logo, aerial view, top-down view",
+    "seed": 2208,
+    "steps": 30,
+    "guidance_scale": 6.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPM++ 2M Karras",
+    "kept": true
+  }
+]
